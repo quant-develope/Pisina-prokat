@@ -13,7 +13,7 @@ MENU = [
     ("Planning", [("size", "Pool size"), ("permit", "Permit"), ("time", "How long it takes"),
                   ("cost", "What sets the price"), ("safety", "Safety"), ("maint", "Maintenance"),
                   ("winter", "The pool in winter"), ("reline", "Liner replacement")]),
-    ("Pisina-Prokat", [("projects", "Projects"), ("areas", "Areas"), ("faq", "Questions"), ("contact", "Contact")]),
+    ("Pisina Prokat - Spartakos", [("projects", "Projects"), ("areas", "Areas"), ("faq", "Questions"), ("contact", "Contact")]),
 ]
 
 FORM = dict(eb="Free, no-obligation quote", h="Let's see which pool fits your plot",
@@ -83,7 +83,7 @@ def S(**kw):
 
 
 PAGES = {"home": dict(
-    path="/en/", title="Prefab pools in Greece | Steel panels and liner | Pisina-Prokat",
+    path="/en/", title="Prefab pools in Greece | Pisina Prokat - Spartakos",
     desc="Prefab swimming pools in Greece with galvanised steel panels and Haogenplast liner. Skimmer, overflow, small and raised pools in Attica and the islands.",
     h1="Prefab pools in Greece", short="Home", hero="pisina-prokat-veranta-thea-thalassa", body=_home, cls="home",
     faq=[("How long does a prefab pool last?", "The galvanised frame is permanent and lasts for decades. The liner has a 10-year written warranty, and when it eventually wears it is replaced without touching the frame."),

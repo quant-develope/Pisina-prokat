@@ -47,7 +47,7 @@ def _contact(p, B):
     return """<div class="phead phead-s"><div class="w">%s<p class="eyebrow">Contact</p><h1>Contact us about your pool</h1>
 <p class="lead">Phone, WhatsApp, Viber, email or the form below. The quickest start is two or three photos of the plot and a rough size. We speak English.</p></div></div>
 <section class="band"><div class="w cgrid">
- <div class="cbox"><h2>Details</h2><p><b>Pisina-Prokat</b> · Spartakos Pools<br>Xenofontos 112, 176 74 Kallithea, Attica, Greece</p>
+ <div class="cbox"><h2>Details</h2><p><b>Pisina Prokat - Spartakos</b> (Spartakos Pools)<br>Xenofontos 112, 176 74 Kallithea, Attica, Greece</p>
  <p>Phone: <a href="tel:+302121048320">+30 212 104 8320</a><br>Mobile, WhatsApp, Viber: <a href="https://wa.me/306936505824">+30 693 650 5824</a><br>Email: <a href="mailto:pisina.gr@gmail.com">pisina.gr@gmail.com</a></p>
  <p>Monday–Saturday. Site visits by appointment.</p><p><a class="btn btn-o" href="https://maps.google.com/?cid=370785818317058797" rel="noopener">Open in Google Maps</a></p></div>
  <div class="cbox"><h2>What to send us</h2><ul class="ticks"><li>Area or island.</li><li>The rough size you have in mind.</li><li>Photos of the spot from two or three angles.</li><li>Whether a lorry and digger can get in.</li><li>When you would like to swim.</li></ul>
@@ -289,11 +289,11 @@ def more3():
                          ("Do you speak English?", "Yes. Many of our clients live abroad and we talk in English by phone, email or WhatsApp.")],
                     rel=["prokat", "permit", "cost", "maint"])
     P["contact"] = dict(slug="contact", short="Contact", hero="pisina-prokat-deck-xaplostres-thea", body=_contact,
-                        title="Contact | Pisina-Prokat prefab pools, Kallithea, Athens",
+                        title="Contact | Pisina Prokat - Spartakos prefab pools, Kallithea, Athens",
                         desc="Contact us about a prefab pool: +30 212 104 8320, WhatsApp and Viber +30 693 650 5824, pisina.gr@gmail.com. Xenofontos 112, Kallithea, Athens.",
                         h1="Contact")
     P["privacy"] = dict(slug="privacy", short="Privacy", hero="tirkouaz-nero-leuko-liner", body=_privacy, noindex=True, no_form=True,
-                        title="Privacy and use of photos | Pisina-Prokat",
+                        title="Privacy and use of photos | Pisina Prokat - Spartakos",
                         desc="How we handle the details you send through the form, and the terms for using the photos on this website.",
                         h1="Privacy")
     return P

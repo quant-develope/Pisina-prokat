@@ -47,7 +47,7 @@ def _contact(p, B):
     return """<div class="phead phead-s"><div class="w">%s<p class="eyebrow">Επικοινωνία</p><h1>Επικοινωνία: πείτε μας για τον χώρο σας</h1>
 <p class="lead">Τηλέφωνο, WhatsApp, Viber, email ή η φόρμα παρακάτω. Η πιο γρήγορη αρχή είναι δυο-τρεις φωτογραφίες του χώρου και περίπου διαστάσεις.</p></div></div>
 <section class="band"><div class="w cgrid">
- <div class="cbox"><h2>Στοιχεία</h2><p><b>Pisina-Prokat</b> · Πισίνες Σπάρτακος<br>Ξενοφώντος 112, 176 74 Καλλιθέα, Αττική</p>
+ <div class="cbox"><h2>Στοιχεία</h2><p><b>Pisina Prokat - Spartakos</b> (Πισίνες Σπάρτακος)<br>Ξενοφώντος 112, 176 74 Καλλιθέα, Αττική</p>
  <p>Τηλέφωνο: <a href="tel:+302121048320">+30 212 104 8320</a><br>Κινητό, WhatsApp, Viber: <a href="https://wa.me/306936505824">+30 693 650 5824</a><br>Email: <a href="mailto:pisina.gr@gmail.com">pisina.gr@gmail.com</a></p>
  <p>Δευτέρα–Σάββατο. Αυτοψίες κατόπιν ραντεβού.</p><p><a class="btn btn-o" href="https://maps.google.com/?cid=370785818317058797" rel="noopener">Άνοιγμα στο Google Maps</a></p></div>
  <div class="cbox"><h2>Τι να μας στείλετε</h2><ul class="ticks"><li>Περιοχή ή νησί.</li><li>Περίπου διαστάσεις που σκέφτεστε.</li><li>Φωτογραφίες του σημείου από δύο-τρεις γωνίες.</li><li>Αν υπάρχει πρόσβαση για φορτηγό και εκσκαφέα.</li><li>Πότε θα θέλατε να κολυμπήσετε.</li></ul>
@@ -154,11 +154,11 @@ def more3():
                          ("Μιλάτε αγγλικά;", "Ναι. Πολλοί πελάτες μας ζουν στο εξωτερικό και τα λέμε στα αγγλικά, στο τηλέφωνο ή στο WhatsApp.")],
                     rel=["prokat", "permit", "cost", "maint"])
     P["contact"] = dict(slug="epikoinonia", short="Επικοινωνία", hero="pisina-prokat-deck-xaplostres-thea", body=_contact,
-                        title="Επικοινωνία | Pisina-Prokat, πισίνες προκάτ, Καλλιθέα",
+                        title="Επικοινωνία | Pisina Prokat - Spartakos, πισίνες προκάτ, Καλλιθέα",
                         desc="Επικοινωνήστε για πισίνα προκάτ: +30 212 104 8320, WhatsApp και Viber +30 693 650 5824, pisina.gr@gmail.com. Ξενοφώντος 112, Καλλιθέα.",
                         h1="Επικοινωνία")
     P["privacy"] = dict(slug="aporrito", short="Απόρρητο", hero="tirkouaz-nero-leuko-liner", body=_privacy, noindex=True, no_form=True,
-                        title="Απόρρητο και χρήση φωτογραφιών | Pisina-Prokat",
+                        title="Απόρρητο και χρήση φωτογραφιών | Pisina Prokat - Spartakos",
                         desc="Πώς χειριζόμαστε τα στοιχεία που στέλνετε με τη φόρμα και ποιοι όροι ισχύουν για τη χρήση των φωτογραφιών του ιστότοπου.",
                         h1="Απόρρητο")
     return P

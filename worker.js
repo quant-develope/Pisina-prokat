@@ -32,11 +32,11 @@ export default {
     if (form.get("_honey")) return json({ success: true });
     if (!get("Όνομα") || !get("Τηλέφωνο")) return json({ success: false, message: "name and phone required" }, 400);
 
-    const subject = "Νέα αίτηση (Pisina-Prokat): " + get("Όνομα") + (get("Γλώσσα") === "English" ? " (English)" : "");
+    const subject = "Νέα αίτηση (Pisina Prokat - Spartakos): " + get("Όνομα") + (get("Γλώσσα") === "English" ? " (English)" : "");
     const text = fields.map(([k, v]) => k + ": " + v).join("\n") + "\n";
     const replyTo = /^[^\s@<>"]+@[^\s@<>"]+\.[^\s@<>"]+$/.test(get("Email")) ? get("Email") : "";
     const headers = [
-      "From: =?UTF-8?B?" + b64("Pisina-Prokat (site)") + "?= <" + FROM + ">",
+      "From: =?UTF-8?B?" + b64("Pisina Prokat - Spartakos (site)") + "?= <" + FROM + ">",
       "To: <" + TO + ">",
       replyTo && "Reply-To: <" + replyTo + ">",
       "Subject: =?UTF-8?B?" + b64(subject) + "?=",

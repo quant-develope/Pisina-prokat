@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Static site generator for the third pools site, Pisina-Prokat (Greek + English).
+"""Static site generator for the third pools site, Pisina Prokat - Spartakos (Greek + English).
 
 Run: python3 src/build.py   (rewrites ../site, which the Cloudflare worker serves as-is)
 Content: content_el.py / content_en.py (one dict per page, same keys in both languages).
@@ -37,7 +37,7 @@ def site_url():
 
 DOMAIN = site_url()
 TODAY = date.today().isoformat()
-VER = "1103a"
+VER = "1103b"
 IMG = {}  # name -> (w, h) of the published jpg
 
 PHONE, PHONE_TEL = "+30 212 104 8320", "+302121048320"
@@ -46,7 +46,7 @@ EMAIL = "pisina.gr@gmail.com"
 MAPS = "https://maps.google.com/?cid=370785818317058797"
 FB = "https://www.facebook.com/pisina.com.gr"
 IG = "https://www.instagram.com/pisines.spartakos"
-NAME = {"el": "Pisina-Prokat", "en": "Pisina-Prokat"}
+NAME = {"el": "Pisina Prokat - Spartakos", "en": "Pisina Prokat - Spartakos"}
 CONTENT = {"el": content_el, "en": content_en}
 ADDR = {"el": "Ξενοφώντος 112, 176 74 Καλλιθέα, Αττική", "en": "Xenofontos 112, 176 74 Kallithea, Attica, Greece"}
 
@@ -56,13 +56,13 @@ UI = {
                side_h="Μιλήστε με τον τεχνικό", side_p="Στείλτε μας μια φωτογραφία του χώρου στο WhatsApp ή στο Viber και θα σας πούμε τι γίνεται εκεί.",
                lang="EN", lang_t="English", priv="Απόρρητο & φωτογραφίες", tag="Πισίνες προκάτ · σχεδιασμός & κατασκευή",
                price="Τιμή: κατόπιν επικοινωνίας, υπολογίζεται για κάθε πισίνα χωριστά.", zoom="Μεγέθυνση",
-               rights="Pisina-Prokat. Πισίνες προκάτ με γαλβανισμένο σκελετό και liner.", copy="© Πισίνες Σπάρτακος"),
+               rights="Pisina Prokat - Spartakos. Πισίνες προκάτ με γαλβανισμένο σκελετό και liner.", copy="© Πισίνες Σπάρτακος"),
     "en": dict(skip="Skip to content", menu="Menu", quote="Ask for a quote", home="Home", call="Call",
                toc="On this page", faq="Questions on this topic", rel="Read also", gal="Photos",
                side_h="Talk to the technician", side_p="Send a photo of your plot on WhatsApp or Viber and we will tell you what fits there.",
                lang="ΕΛ", lang_t="Ελληνικά", priv="Privacy & photos", tag="Prefab pools · design & build",
                price="Price: on request, worked out for each pool.", zoom="Enlarge",
-               rights="Pisina-Prokat. Prefab pools with galvanised steel frame and liner.", copy="© Spartakos Pools"),
+               rights="Pisina Prokat - Spartakos. Prefab pools with galvanised steel frame and liner.", copy="© Spartakos Pools"),
 }
 
 
@@ -157,7 +157,7 @@ def header(p):
     other = "en" if lang == "el" else "el"
     return """<a class="skip" href="#main">{skip}</a>
 <header class="hdr"><div class="w hdr-in">
- <a class="brand" href="{home}">{logo}<span class="bw"><b>pisina<i>·</i>prokat</b><small>{tag}</small></span></a>
+ <a class="brand" href="{home}">{logo}<span class="bw"><b>Pisina Prokat<i> - </i>Spartakos</b><small>{tag}</small></span></a>
  <nav class="nav" aria-label="main">{nav}</nav>
  <div class="hdr-act">
   <a class="lang" href="{alt}" hreflang="{other}" lang="{other}" title="{lang_t}">{lang_b}</a>
@@ -223,7 +223,7 @@ def footer(p):
     cols = "".join('<div><h3>%s</h3>%s</div>' % (g, "".join('<a href="%s">%s</a>' % (path_of(lang, k), n) for k, n in links))
                    for g, links in C.MENU[:3])
     return """<footer class="ftr"><div class="w ftr-g">
- <div class="ftr-b"><a class="brand" href="{home}">{logo}<span class="bw"><b>pisina<i>·</i>prokat</b><small>{tag}</small></span></a>
+ <div class="ftr-b"><a class="brand" href="{home}">{logo}<span class="bw"><b>Pisina Prokat<i> - </i>Spartakos</b><small>{tag}</small></span></a>
   <p>{addr}<br><a href="tel:{tel}">{phone}</a> · <a href="https://wa.me/{wa}">{mobile}</a><br><a href="mailto:{email}">{email}</a></p>
   <p><a href="{maps}" rel="noopener">Google Maps</a> · <a href="{fb}" rel="noopener">Facebook</a> · <a href="{ig}" rel="noopener">Instagram</a></p>
   <p class="small">{price}</p></div>
@@ -261,7 +261,7 @@ def image_ld(names, p):
         out.append({"@context": "https://schema.org", "@type": "ImageObject", "contentUrl": "%s/img/%s.jpg" % (DOMAIN, n),
                     "url": "%s/img/%s.jpg" % (DOMAIN, n), "name": d, "caption": d, "description": d,
                     "width": w, "height": h, "encodingFormat": "image/jpeg", "inLanguage": lang,
-                    "creditText": "Πισίνες Σπάρτακος / Pisina-Prokat", "copyrightNotice": UI[lang]["copy"],
+                    "creditText": "Πισίνες Σπάρτακος / Pisina Prokat - Spartakos", "copyrightNotice": UI[lang]["copy"],
                     "creator": {"@type": "Organization", "name": "Πισίνες Σπάρτακος"},
                     "license": DOMAIN + path_of(lang, "privacy") + "#photos",
                     "acquireLicensePage": DOMAIN + path_of(lang, "contact"),
@@ -302,7 +302,7 @@ def head(p, images):
 <meta name="robots" content="{robots}">
 <link rel="canonical" href="{url}">{alt}
 <meta property="og:type" content="{ogtype}">
-<meta property="og:site_name" content="Pisina-Prokat">
+<meta property="og:site_name" content="Pisina Prokat - Spartakos">
 <meta property="og:locale" content="{locale}">
 <meta property="og:locale:alternate" content="{olocale}">
 <meta property="og:title" content="{title}">
@@ -493,7 +493,7 @@ def main():
     write("/robots.txt", "User-agent: *\nAllow: /\n\nSitemap: %s/sitemap.xml\n" % DOMAIN)
     write("/_headers", "/img/*\n  Cache-Control: public, max-age=2592000\n/assets/*\n  Cache-Control: public, max-age=31536000, immutable\n"
           "/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n")
-    write("/site.webmanifest", json.dumps({"name": "Pisina-Prokat", "short_name": "Pisina-Prokat", "start_url": "/", "display": "browser",
+    write("/site.webmanifest", json.dumps({"name": "Pisina Prokat - Spartakos", "short_name": "Pisina Prokat", "start_url": "/", "display": "browser",
                                            "background_color": "#fbfaf6", "theme_color": "#0b6e74",
                                            "icons": [{"src": "/icon-192.png", "sizes": "192x192", "type": "image/png"},
                                                      {"src": "/icon-512.png", "sizes": "512x512", "type": "image/png"}]}))

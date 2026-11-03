@@ -53,7 +53,7 @@ li { margin: .35em 0; }
 .hdr-in { display: flex; align-items: center; gap: 24px; height: 70px; }
 .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--ink); }
 .brand .logo { width: 42px; height: 42px; flex: none; }
-.bw b { display: block; font-size: 1.22rem; font-weight: 800; letter-spacing: -.03em; line-height: 1; }
+.bw b { display: block; font-size: 1.12rem; font-weight: 800; letter-spacing: -.02em; line-height: 1.05; }
 .bw b i { color: var(--apricot); font-style: normal; }
 .bw small { display: block; font-size: .7rem; color: var(--muted); margin-top: 3px; letter-spacing: .02em; }
 .nav { display: flex; gap: 4px; margin-left: auto; }

@@ -1,4 +1,4 @@
-# Pisina-Prokat (third pools site)
+# Pisina Prokat - Spartakos (third pools site)
 
 Static site, Greek + English (38 + 38 pages), served by the Cloudflare worker `pisina-prokat` (Workers Builds: push to `main` = deploy).
 
