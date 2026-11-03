@@ -1,0 +1,21 @@
+{
+  "name": "pisina-prokat",
+  "main": "worker.js",
+  "compatibility_date": "2025-10-01",
+  // SITE_URL = the site address used in canonicals, hreflang, sitemaps, robots and schema (src/build.py reads it).
+  // When a custom domain is attached to this worker: change SITE_URL, run python3 src/build.py, push,
+  // then set REDIRECT to "on" so any other host (workers.dev, www) gets a 301 to SITE_URL.
+  "vars": { "SITE_URL": "https://pisina-prokat.unknwn-creation.workers.dev", "REDIRECT": "off" },
+  "assets": {
+    "directory": "./site",
+    "binding": "ASSETS",
+    "not_found_handling": "404-page",
+    "html_handling": "auto-trailing-slash",
+    "run_worker_first": true
+  },
+  // Quote form leads (worker.js): same sender domain and inbox as the other two sites.
+  // The address must be a verified destination in Email Routing of spartakos-pisina.com (it already is).
+  "send_email": [
+    { "name": "LEAD", "destination_address": "pisina.gr@gmail.com" }
+  ]
+}
