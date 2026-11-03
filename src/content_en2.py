@@ -61,7 +61,7 @@ def more():
         secs=[
             ("What it is made of", """<p>Two layers of PVC with polyester mesh between them. The mesh gives tear strength and keeps the dimensions stable in the heat. The top layer has a lacquer that protects against sun and pool chemicals.</p>"""),
             ("How it is fitted", """<p>The liner arrives in rolls. On site it is laid out and cut to the pool, and the strips are joined by heat welding: hot air melts both surfaces into one. Seams get a bead of liquid PVC for extra sealing. At the top the liner is fixed into a special profile.</p>{{ph:skalia-pisinas-liner-leuko}}"""),
-            ("Anti-slip liner", """<p>For steps and shallow areas there are textured ranges, such as Haogenplast 3D. Your foot grips without the surface feeling rough. For pools with children or at {{k:rentals|holiday lets}} we recommend it at least on the steps.</p>"""),
+            ("Anti-slip liner", """<p>For steps and shallow areas there are textured ranges, such as Haogenplast 3D. Your foot grips without the surface feeling rough. For pools with children or at holiday lets we recommend it at least on the steps.</p>"""),
             ("How long it lasts and what wears it", """<p>The warranty is 10 years. Liners that last longest have one thing in common: stable water chemistry. High chlorine and low pH eat the lacquer. See {{k:salt|salt chlorination}} and {{k:maint|maintenance}}. When the time comes, a {{k:reline|liner replacement}} is done without touching the frame.</p>"""),
         ],
         faq=[("Does the liner tear easily?", "Not in normal use. A sharp object can puncture it, but small holes are patched with the same material, even underwater."),
@@ -97,11 +97,11 @@ def more():
         facts=[("3 types", "of entry"), ("anti-slip", "liner on steps")],
         secs=[
             ("Full-width steps", """<p>Like a small amphitheatre at one end of the pool. You sit, children play, older people get in easily. They need a little more pool length, since they take water away from swimming.</p>"""),
-            ("Corner steps", """<p>A triangular or rectangular step in one corner. It keeps most of the pool free and works well in {{k:mini|small pools}}.</p>{{ph:skalia-gonias-pisina-prokat}}"""),
+            ("Corner steps", """<p>A triangular or rectangular step in one corner. It keeps most of the pool free and works well in small pools.</p>{{ph:skalia-gonias-pisina-prokat}}"""),
             ("Stainless ladder", """<p>The simplest option: a stainless steel ladder fixed into the paving around the pool. It takes no space in the water. We often add one opposite the steps.</p>{{ph:skala-inox-pisina-prokat}}"""),
             ("How they are built in a prefab pool", """<p>Steps are set inside the frame before the liner, and the liner covers them like the rest of the interior. There are no joints between different materials for water to get into. On the edges we use anti-slip liner or a contrasting strip so each step is visible underwater.</p>"""),
         ],
-        rel=["safety", "mini", "liner", "prokat"])
+        rel=["safety", "liner", "prokat"])
 
     P["filter"] = S(
         slug="pool-filtration", short="Filtration", kicker="Equipment",
@@ -135,7 +135,7 @@ def more():
             ("What to watch", """<ul class="ticks"><li>Metal parts (ladders, lights) must be stainless of a suitable grade.</li><li>The cell is descaled once or twice a year, especially with hard water.</li><li>In great heat or after a party, a chlorine shock helps.</li></ul>"""),
         ],
         faq=[("Is a salt pool a chlorine-free pool?", "No. It is disinfected with chlorine; the chlorine is simply made from the salt inside the unit instead of being added by you.")],
-        rel=["filter", "maint", "rentals", "liner"])
+        rel=["filter", "maint", "liner"])
 
     P["light"] = S(
         slug="pool-lighting", short="Lighting", kicker="Equipment",
@@ -152,7 +152,7 @@ def more():
             ("Beyond the water", """<p>Low lights on the deck steps, at the base of plants or under the coping of a {{k:raised|raised pool}} finish the picture and help you see where you step.</p>{{ph:pisina-skouro-liner-kipos-fotismos}}"""),
         ],
         gal=["pisina-prokat-limnos-sousouroupo", "yperypsomeni-pisina-deck-nychta"],
-        rel=["colours", "deck", "raised", "rentals"])
+        rel=["colours", "deck", "raised"])
 
     P["heat"] = S(
         slug="pool-heating", short="Heating", kicker="Equipment",
@@ -168,7 +168,7 @@ def more():
             ("Solar collectors", """<p>Black pipes or panels on a roof, through which pool water flows. They use no electricity, but need an area of about half the pool and plenty of sun. A good option for houses with a free south-facing roof.</p>"""),
             ("Which option for which pool", """<p>Small pool or spa: a small heat pump, quick results. Large family pool: a cover plus a heat pump with enough output. Holiday lets: a heat pump so the pool opens from Easter. Dark {{k:colours|liners}} help a little too.</p>"""),
         ],
-        rel=["cover", "mini", "colours", "winter"])
+        rel=["cover", "colours", "winter"])
 
     P["cover"] = S(
         slug="pool-cover", short="Pool cover", kicker="Equipment",
@@ -201,6 +201,60 @@ def more():
             ("Falls and drainage", """<p>The surround falls slightly away from the pool so rain and garden water stay out. In an {{k:overflow|overflow pool}} it is the opposite: the paving falls towards the grating.</p>"""),
         ],
         rel=["skimmer", "light", "safety", "colours"])
+
+    P["renov"] = S(
+        slug="prefab-pool-renovation", short="Pool renovation", kicker="Renovation",
+        title="Prefab pool renovation: new liner, equipment and coping",
+        desc="Renovating an old prefab pool: new liner, pump and filter, LED lights, coping and deck. What we check first and the right order of works.",
+        h1="Prefab pool renovation: an old pool made new",
+        lead="A pool that is 15 or 20 years old does not need to be demolished. The galvanised frame is usually sound. We replace what has aged around it, in the right order.",
+        hero="pisina-liner-psifida-deck-fotismos",
+        facts=[("same", "frame, no digging"), ("one", "team for every job")],
+        secs=[
+            ("Site check first", """<p>Before talking colours we check the basics: frame, braces, flanges at the inlets, pipework and plant room. If the pool loses water, we find the {{k:leak|leak}} first, because a new liner over a dripping pipe makes no sense.</p>"""),
+            ("What usually changes", """<ul class="ticks"><li><b>Liner.</b> The most visible part. See {{k:reline|liner replacement}} and the {{k:membrane|membrane options}}.</li><li><b>Pump and filter.</b> A variable-speed pump uses far less power than an old single-speed one.</li><li><b>Disinfection.</b> Many owners switch to {{k:salt|salt chlorination}} during a renovation.</li><li><b>Lighting.</b> Old halogen lights become {{k:light|LED}} in the same niches.</li><li><b>Coping and {{k:deck|deck}}.</b> Cracked slabs and rotten boards are replaced together with the liner.</li></ul>"""),
+            ("The right order", """<ol class="tl"><li>Drain and remove the old liner.</li><li>Repairs to frame, base and pipes.</li><li>New inlets, lights and skimmers where needed.</li><li>Underlay and new liner.</li><li>Fill, plant room, commissioning.</li><li>Coping and deck last, so trades do not walk on the new liner.</li></ol>{{ph:topothetisi-gkri-liner-pisina-prokat}}"""),
+            ("Pools we did not build", """<p>We also renovate prefab pools from other makers once we have seen the frame and the liner profile. Send photos of the coping, the plant room and the inside of the pool for a first view. The price is given on request, in writing.</p>"""),
+        ],
+        faq=[("How long does a renovation take?", "The liner alone takes a few days. With plant room, lights and coping, we give the schedule after the site visit, depending on the works."),
+             ("When is the best time?", "Autumn and winter: the pool is not in use and it is ready by spring.")],
+        rel=["reline", "leak", "membrane", "colours"])
+
+    P["leak"] = S(
+        slug="liner-pool-leak", short="Pool leak", kicker="Repair",
+        title="Leak in a liner pool: how we find it and repair it",
+        desc="Is your pool losing water? How to tell evaporation from a leak, the bucket test, where liner pools usually leak and how the leak is repaired.",
+        h1="Leak in a liner pool: evaporation or a hole?",
+        lead="Every pool loses some water in summer. The question is whether it loses more than evaporates. A simple test shows it, and most leaks are fixed without a new liner.",
+        hero="stomia-epistrofis-liner-ammou",
+        facts=[("bucket test", "24 hours"), ("patch", "often without draining")],
+        secs=[
+            ("The bucket test", """<ol class="tl"><li>Fill a bucket with pool water and set it on the first step so it stays at the same temperature.</li><li>Mark the level inside the bucket and the pool level at the skimmer.</li><li>After 24 hours with the pump off, compare.</li></ol><p>If the pool dropped much more than the bucket, there is a leak. Repeat with the pump on: if the gap grows, the leak is probably in the pressure pipes.</p>"""),
+            ("Where it usually is", """<ul class="ticks"><li>Around the flanges of skimmers, inlets and lights.</li><li>At the corners of steps, where the liner works hardest.</li><li>Where something sharp was dropped.</li><li>In the pipes and joints of the plant room.</li></ul><p>A drop of dye near the suspect spot, in still water, shows whether it is drawn outwards.</p>{{ph:skimmer-se-galvanismeno-panel}}"""),
+            ("How it is repaired", """<p>Small tears close with a patch of the same material, often under water. Flanges and gaskets are changed with the level lowered. When the liner has many worn spots or has hardened, a patch only buys time and the real fix is a {{k:reline|liner replacement}}.</p>"""),
+            ("Do not drain it yourself", """<p>A liner pool is not drained 'to have a look'. Without water the liner can shift and, in wet ground, outside pressure loads the walls. Call us before you open the drain.</p>"""),
+        ],
+        faq=[("How much water loss is normal?", "In summer, with sun and wind, a few millimetres a day is evaporation. More than that, or loss in winter too, needs a check."),
+             ("Do you repair pools by other makers?", "Yes, liner pools. Send photos and the result of the bucket test.")],
+        rel=["reline", "renov", "liner", "maint"])
+
+    P["membrane"] = S(
+        slug="liner-or-reinforced-membrane", short="Liner or membrane", kicker="Liner",
+        title="Pool liner or reinforced membrane? Thickness, strength, use",
+        desc="Pool liner or 1.5 mm reinforced PVC membrane: thickness, reinforcement, on-site welding, anti-slip ranges and where each one fits.",
+        h1="Liner or reinforced membrane: what goes into your pool",
+        lead="Both are PVC and both make the pool watertight. The difference is thickness, reinforcement and how they are fitted. Which one fits depends on the shape and use of the pool.",
+        hero="liner-haogenplast-3d-mple",
+        facts=[("1.5 mm", "reinforced membrane"), ("10 years", "written warranty")],
+        secs=[
+            ("Bag liner", """<p>The classic liner is made in the factory to the pool's size, as one bag, and hangs from a profile at the top of the wall. It is quick to fit and suits simple rectangular shapes.</p>"""),
+            ("Reinforced membrane", """<p>A reinforced membrane has a polyester mesh inside and is about 1.5 mm thick. It comes in rolls and is hot-air welded on site. That lets it cover steps, benches, {{k:overflow|overflow}} channels and odd corners without wrinkles. It takes knocks and heavy use better.</p>{{ph:topothetisi-gkri-liner-pisina-prokat}}"""),
+            ("Ranges and textures", """<ul class="ticks"><li><b>Plain colours</b>, for clean water colours. See {{k:colours|liner colours}}.</li><li><b>Printed</b>, with a mosaic or stone look.</li><li><b>Textured 3D</b>, anti-slip for steps and shallow areas.</li></ul>{{ph:liner-haogenplast-stoneflex-ammos}}"""),
+            ("What we suggest", """<p>For a pool with inside steps, a bench or an overflow edge, reinforced membrane. For a simple rectangle with a stainless ladder, both work. At {{k:reline|liner replacement}} you can switch from one to the other once we have checked the profile.</p>"""),
+        ],
+        faq=[("Which lasts longer?", "With good water chemistry both outlast the warranty. Reinforced membrane copes better with knocks and heavy foot traffic."),
+             ("Is a liner slippery?", "Smooth ranges are a little slippery when wet. For steps and shallow areas we suggest a textured anti-slip range.")],
+        rel=["liner", "colours", "reline", "steps"])
 
     from content_en3 import more3
     P.update(more3())

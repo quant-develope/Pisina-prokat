@@ -27,17 +27,6 @@ def _projects(p, B):
     return out
 
 
-def _areas(p, B):
-    keys = ["areas_attiki", "areas_kyklades", "areas_dodekanisa", "areas_ionio", "areas_aigaio", "areas_thessalia"]
-    cards = "".join('<a class="rc" href="%s">%s<span><b>%s</b><small>%s</small></span></a>' % (
-        B.path_of("en", k), B.pic(B.PAGES[("en", k)]["hero"], "en", "(min-width: 980px) 30vw, 50vw", zoom=False, alt=B.PAGES[("en", k)]["h1"]),
-        B.PAGES[("en", k)]["short"], B.PAGES[("en", k)]["card"]) for k in keys)
-    return """<div class="phead phead-s"><div class="w">%s<p class="eyebrow">Where we build</p><h1>Areas: prefab pools across Greece</h1>
-<p class="lead">We are based in Kallithea, Athens, but the panels travel. Every region has its own conditions: wind, ground, water, access, ferries. Here is what that means for your pool.</p></div></div>
-<section class="band"><div class="w"><div class="rcs rcs-3">%s</div></div></section>
-<section class="band band-soft"><div class="w w-n"><h2>What if my area is not listed?</h2><p>We build all over Greece. Send us the location and a few photos of the plot on WhatsApp or through the form, and we will tell you how we organise transport and the team.</p></div></section>""" % (B.crumbs(p), cards)
-
-
 def _faq_page(p, B):
     return """<div class="phead phead-s"><div class="w">%s<p class="eyebrow">Answers</p><h1>Prefab pool questions and answers</h1>
 <p class="lead">The questions we hear most on the phone and on site visits, with short answers and links for anyone who wants more.</p></div></div>""" % B.crumbs(p)
@@ -65,11 +54,6 @@ def _privacy(p, B):
 </div></section>""" % B.crumbs(p)
 
 
-def _area(slug, short, card, title, desc, h1, lead, hero, facts, secs, faq=None):
-    return dict(slug="areas/" + slug, short=short, card=card, kicker="Area", title=title, desc=desc, h1=h1, lead=lead,
-                hero=hero, facts=facts, secs=secs, faq=faq or [], parent="areas", rel=["areas", "stages", "permit", "contact"])
-
-
 def more3():
     P = {}
     P["size"] = S(
@@ -81,13 +65,13 @@ def more3():
         hero="pisina-prokat-deck-xaplostres-thea",
         facts=[("8 × 4 m", "the most common"), ("1.10–1.50 m", "depth at the walls")],
         secs=[
-            ("For cooling off and play", """<p>If the pool is for cooling off and for children to play, 5–6 m long and 3 m wide is enough. A depth of 1.10–1.20 m is ideal: every adult can stand, and water volleyball works. See also {{k:mini|small pool}}.</p>"""),
+            ("For cooling off and play", """<p>If the pool is for cooling off and for children to play, 5–6 m long and 3 m wide is enough. A depth of 1.10–1.20 m is ideal: every adult can stand, and water volleyball works. See also small pool.</p>"""),
             ("For swimming", """<p>To swim without turning all the time, length matters more than width. From 10 m upwards your stroke finds a rhythm. A long, narrow 10–12 × 3 m pool swims better than an 8 × 5 m one with the same water.</p>"""),
             ("For family and friends", """<p>8 × 4 m is the most common size because it holds six to eight people comfortably, has room for steps and does not need oversized equipment. We often add wide steps for seating.</p>{{ph:pisina-prokat-limnos-petrino-spiti}}"""),
             ("What changes with size", """<ul class="ticks"><li>Above 50 m² the {{k:permit|permit}} process changes.</li><li>Water volume sets the pump, filter and heating.</li><li>Surface area sets the number of skimmers, the cover and evaporation.</li><li>The surround needs at least another metre all round.</li></ul>"""),
         ],
         faq=[("How deep for diving?", "Head-first diving needs far more depth than a home pool has. For home pools we advise no diving and mark it on the coping.")],
-        rel=["mini", "permit", "cost", "skimmer"])
+        rel=["permit", "cost", "skimmer"])
 
     P["permit"] = S(
         slug="pool-permit", short="Pool permit", kicker="Planning",
@@ -101,11 +85,11 @@ def more3():
             ("Pools up to 50 m²", """<p>For a pool with up to 50 m² of water surface on a plot with a legal building, Greek law provides for a small-scale works approval (έγκριση εργασιών μικρής κλίμακας). A civil engineer submits it online with a survey and drawings. It is quicker than a full building permit.</p>"""),
             ("Over 50 m²", """<p>Larger pools and special cases (holiday accommodation, protected areas) need a permit with a fuller file. Your engineer tells you from the start which case applies to your plot.</p>"""),
             ("What is checked", """<ul class="ticks"><li>The pool's distance from the plot boundaries.</li><li>That the building on the plot is legal or regularised.</li><li>Local rules: traditional settlements, the foreshore, archaeological zones.</li></ul>
-<p>On the islands, especially the {{k:areas_kyklades|Cyclades}}, there are often extra rules on the form and materials of the surround.</p>"""),
+<p>On the islands, especially the Cyclades, there are often extra rules on the form and materials of the surround.</p>"""),
             ("What we do", """<p>We give your engineer the drawings and the pool details: sizes, depths, plant room location. If you have no engineer, we can introduce colleagues who prepare these files often. The build starts once the approval is in your hands.</p>"""),
         ],
         faq=[("Is this legal advice?", "No. Rules change and each plot has its own terms. The final word belongs to the engineer who signs the file.")],
-        rel=["size", "time", "stages", "rentals"])
+        rel=["size", "time", "stages"])
 
     P["time"] = S(
         slug="build-time", short="Build time", kicker="Planning",
@@ -124,7 +108,7 @@ def more3():
             ("What causes delays", """<ul class="ticks"><li>Rock in the excavation that did not show.</li><li>Rain while digging.</li><li>Access: narrow lanes, steps, ferries to islands.</li><li>Design changes after materials are ordered.</li></ul>"""),
             ("How to be ready for summer", """<p>Start in autumn or winter. We have more time then, the approval runs without pressure and the pool is built in spring, before the heat. People who call us in June usually swim in August, or the following year.</p>{{ph:stomia-epistrofis-liner-ammou}}"""),
         ],
-        rel=["stages", "permit", "rentals", "cost"])
+        rel=["stages", "permit", "cost"])
 
     P["cost"] = S(
         slug="what-sets-the-price", short="What sets the price", kicker="Planning",
@@ -211,66 +195,6 @@ def more3():
                          title="Projects: photos of prefab pools we have built",
                          desc="Photos of prefab pools we have built on Limnos, in Attica and on the islands: finished pools, overflow and raised pools, and build stages.",
                          h1="Projects", rel=["prokat", "overflow", "raised", "colours"])
-    P["areas"] = dict(slug="areas", short="Areas", hero="pisina-yperxeilisis-thea-xorio", body=_areas,
-                      title="Prefab pools in Attica, the islands and all of Greece",
-                      desc="Where we build prefab pools: Attica, the Cyclades, the Dodecanese, the Ionian, the North Aegean and Thessaly. Conditions, transport and planning by region.",
-                      h1="Areas")
-    P["areas_attiki"] = _area(
-        "attica", "Attica", "Northern, southern and eastern suburbs, and Salamina.",
-        "Prefab pool in Attica: Athens suburbs and Salamina",
-        "Building a prefab pool in Attica: small gardens, plots in Mesogeia and the southern suburbs, Salamina. Site visits from Kallithea, price on request.",
-        "Prefab pool in Attica", "We are based in Kallithea, so Attica is our neighbourhood. Here the challenge is rarely distance; it is space: small gardens, narrow lanes, neighbours close by.",
-        "pisina-prokat-xylini-stefani-gazon", [("same day", "site visit, often"), ("Salamina", "projects by ferry")],
-        [("Small suburban gardens", """<p>In many Attica homes the pool has to fit beside a garden, parking and neighbours. A {{k:mini|small pool}} with corner steps works well there. Panels go through narrow gateways and the digger can be a compact one.</p>"""),
-         ("Mesogeia, east and south Attica", """<p>On the larger plots of Mesogeia and the coast we often meet rock just below the surface. Then we look at shallower digging or a {{k:raised|raised pool}}. On the coast the wind brings sand, so a good cover and skimmer position matter.</p>"""),
-         ("Salamina", """<p>We have built a pool on Salamina too. The ferry makes transport easy and the team commutes, so the build time is almost the same as in Attica.</p>"""),
-         ("How we start", """<p>Send us the address and photos. In Attica the site visit is usually arranged within the same week.</p>{{ph:pisina-skouro-liner-kipos-fotismos}}""")])
-    P["areas_kyklades"] = _area(
-        "cyclades", "Cyclades", "Mykonos and the other islands, with meltemi wind and little water.",
-        "Prefab pool in the Cyclades: Mykonos and the Aegean islands",
-        "A prefab pool in the Cyclades: panels shipped by ferry, the meltemi wind, rock, water by tanker and building rules. We have built on Mykonos. Price on request.",
-        "Prefab pool in the Cyclades", "In the Cyclades a pool is almost expected for a house or holiday let. The conditions are special, though: wind, rock, little water and ferries.",
-        "pisina-prokat-veranta-thea-thalassa", [("Mykonos", "our project"), ("ferry", "for materials")],
-        [("Shipping by ferry", """<p>Panels, liner and equipment are loaded onto a lorry in Piraeus or Rafina and arrive by ferry. Because a prefab pool is a set of stackable parts, transport is far simpler than for materials made on site. We have built a pool on Mykonos.</p>"""),
-         ("Meltemi and salt air", """<p>The summer wind brings dust and raises evaporation. We place skimmers on the downwind side and recommend a {{k:cover|cover}}. Salty air calls for stainless steel of a suitable grade.</p>"""),
-         ("Rock and slopes", """<p>Many plots are on a rocky {{k:slope|slope}}. A half-sunk, half-raised pool with an {{k:overflow|overflow edge}} towards the sea is often the most sensible answer.</p>"""),
-         ("Water and rules", """<p>On many islands the first fill comes by tanker. A sensibly sized pool and a cover keep the year's water low. The Cyclades also have special building rules, which the engineer checks for the {{k:permit|approval}}.</p>""")])
-    P["areas_dodekanisa"] = _area(
-        "dodecanese", "Dodecanese", "Rhodes and nearby islands, with a long season.",
-        "Prefab pool in the Dodecanese: Rhodes and the islands",
-        "A prefab pool on Rhodes and in the Dodecanese: a long tourist season, pools for villas and holiday lets, materials shipped by ferry. Price on request.",
-        "Prefab pool in the Dodecanese", "On Rhodes and the nearby islands the season runs from spring to late autumn. A pool here works for many months, so it is worth designing it for that.",
-        "pisina-prokat-deck-xaplostres-thea", [("Rhodes", "our project"), ("April–October", "season")],
-        [("A project on Rhodes", """<p>We have built a pool on Rhodes. Materials travel by ferry from Piraeus and the team stays on the island for the duration of the work.</p>"""),
-         ("A pool for a long season", """<p>As the pool will run for many months, we recommend a variable-speed pump, {{k:salt|salt chlorination}} with automatic pH and a {{k:heat|heat pump}} for the shoulder months.</p>"""),
-         ("Villas and holiday lets", """<p>Many owners here build to rent. See what we focus on in {{k:rentals|pool for holiday rentals}}: durable equipment, anti-slip steps and a look that photographs well.</p>{{ph:pisina-liner-psifida-deck-fotismos}}""")])
-    P["areas_ionio"] = _area(
-        "ionian-islands", "Ionian", "Corfu and the Ionian islands, green and rainier.",
-        "Prefab pool in the Ionian: Corfu and the Ionian islands",
-        "A prefab pool on Corfu and the Ionian islands: green gardens, winter rain, drainage, leaves and the right covers. Price on request.",
-        "Prefab pool in the Ionian islands", "The Ionian is greener and wetter than the Aegean. Pools here usually sit in gardens with trees, and that changes a few choices.",
-        "pisina-skouro-liner-kipos-fotismos", [("Corfu", "our project"), ("rain", "good drainage")],
-        [("A project on Corfu", """<p>We have built a pool on Corfu. Transport goes by road to Igoumenitsa and from there by ferry.</p>"""),
-         ("Rainwater", """<p>With more winter rain, drainage around the pool matters. We make sure water is led away from the walls and the surround falls outwards. See {{k:deck|deck and surround}}.</p>"""),
-         ("Trees and leaves", """<p>Gardens with olive trees and cypresses mean leaves in the water. Two skimmers instead of one, a robot cleaner and a winter {{k:cover|cover}} make the difference. Dark liners suit the green landscape very well.</p>""")])
-    P["areas_aigaio"] = _area(
-        "north-aegean", "North Aegean", "Limnos and the islands of the north Aegean.",
-        "Prefab pool on Limnos and in the North Aegean",
-        "A prefab pool on Limnos and in the North Aegean: our 2023 project beside a stone house, a small spa pool, strong winds and ferry transport.",
-        "Prefab pool on Limnos and in the North Aegean", "On Limnos in 2023 we built a pool beside a stone house, together with a small spa pool under the pergola. The photos are from there.",
-        "pisina-prokat-limnos-petrino-spiti", [("2023", "project on Limnos"), ("spa", "small pool with hydromassage")],
-        [("The Limnos project", """<p>The skimmer pool with a light liner sits beside the stone wall of the house, looking out to sea. A little further, under the reed pergola, is a small spa pool with massage jets.</p>{{ph:spa-pisina-prokat-limnos-veranta}}"""),
-         ("Wind and climate", """<p>The north Aegean islands have strong winds and cooler nights. A {{k:cover|solar cover}} keeps the warmth, and the skimmers are positioned with the wind in mind.</p>"""),
-         ("After dark", """<p>With lights in the pool and the pergola, the garden lives on after sunset. See {{k:light|pool lighting}}.</p>{{ph:pisina-prokat-limnos-sousouroupo}}""")])
-    P["areas_thessalia"] = _area(
-        "thessaly", "Thessaly & mainland", "Trikala and mainland Greece, with cold winters.",
-        "Prefab pool in Trikala, Thessaly and mainland Greece",
-        "A prefab pool in Thessaly and mainland Greece: our project in Trikala, hot summers, winter frost, heating and closing the pool correctly.",
-        "Prefab pool in Thessaly and mainland Greece", "On the mainland, summers are very hot and winters cold. The pool has to cope with both.",
-        "pisina-anthraki-liner-skalia", [("Trikala", "our project"), ("frost", "proper winterising")],
-        [("A project in Trikala", """<p>We have built a pool in Trikala. On the mainland materials go by road straight to site, so the logistics are simple.</p>"""),
-         ("Frost", """<p>Where winter brings frost, the pool is closed properly: level below the skimmers, drained pipes, winterising chemicals and a cover. Details in {{k:winter|the pool in winter}}. The pool is not drained.</p>"""),
-         ("A longer season", """<p>With a {{k:heat|heat pump}} and a cover, the water is pleasant from May to late September, even where nights are cool.</p>""")])
     P["faq"] = dict(slug="faq", short="Questions", hero="xylini-stefani-pisinas-konta", body=_faq_page,
                     title="Prefab pool FAQ: liner, permits, upkeep and price",
                     desc="Answers about prefab pools in Greece: lifespan, permits, build time, liner, maintenance, winter, price on request and building on the islands.",

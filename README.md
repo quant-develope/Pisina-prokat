@@ -8,4 +8,5 @@ Static site, Greek + English (38 + 38 pages), served by the Cloudflare worker `p
 - SEO: canonical + hreflang el/en/x-default, `sitemap.xml` (index) → `sitemap-pages.xml` and `sitemap-images.xml`, JSON-LD (business, breadcrumbs, WebPage/Article, FAQ, ImageObject with licence info).
 - Site address: `vars.SITE_URL` in `wrangler.jsonc`. When a custom domain is attached to the worker, change SITE_URL, rebuild, push, then set `REDIRECT` to `"on"` so other hosts 301 to it.
 - Lead form: `worker.js` handles `POST /api/lead` and emails pisina.gr@gmail.com via Email Routing (binding LEAD), same as the other two sites.
+- Specialisation (owner decision 2026-11-03): this site owns **pool liners, liner replacement, leaks and renovation of existing pools**. Do not add small/mini pool, holiday-rental, villa or area/region pages: other Spartakos sites own those. Removed pages 301 in `worker.js` (MOVED).
 - Owner rules: prefab (prokat) pools only, no prices (price "on request"), light theme.
