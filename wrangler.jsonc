@@ -5,7 +5,7 @@
   // SITE_URL = the site address used in canonicals, hreflang, sitemaps, robots and schema (src/build.py reads it).
   // When a custom domain is attached to this worker: change SITE_URL, run python3 src/build.py, push,
   // then set REDIRECT to "on" so any other host (workers.dev, www) gets a 301 to SITE_URL.
-  "vars": { "SITE_URL": "https://pisina-prokat.unknwn-creation.workers.dev", "REDIRECT": "off" },
+  "vars": { "SITE_URL": "https://prokat-pisines.com", "REDIRECT": "on" },
   "assets": {
     "directory": "./site",
     "binding": "ASSETS",

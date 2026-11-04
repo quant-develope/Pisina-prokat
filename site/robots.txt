@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://pisina-prokat.unknwn-creation.workers.dev/sitemap.xml
+Sitemap: https://prokat-pisines.com/sitemap.xml
