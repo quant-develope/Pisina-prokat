@@ -42,7 +42,7 @@ IMG = {}  # name -> (w, h) of the published jpg
 
 PHONE, PHONE_TEL = "+30 212 104 8320", "+302121048320"
 MOBILE, WA = "+30 693 650 5824", "306936505824"
-EMAIL = "pisina.gr@gmail.com"
+EMAIL = "pisinagr@gmail.com"
 MAPS = "https://maps.google.com/?cid=370785818317058797"
 FB = "https://www.facebook.com/pisina.com.gr"
 IG = "https://www.instagram.com/pisines.spartakos"

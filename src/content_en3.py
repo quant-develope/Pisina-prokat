@@ -37,7 +37,7 @@ def _contact(p, B):
 <p class="lead">Phone, WhatsApp, Viber, email or the form below. The quickest start is two or three photos of the plot and a rough size. We speak English.</p></div></div>
 <section class="band"><div class="w cgrid">
  <div class="cbox"><h2>Details</h2><p><b>Pisina Prokat - Spartakos</b> (Spartakos Pools)<br>Xenofontos 112, 176 74 Kallithea, Attica, Greece</p>
- <p>Phone: <a href="tel:+302121048320">+30 212 104 8320</a><br>Mobile, WhatsApp, Viber: <a href="https://wa.me/306936505824">+30 693 650 5824</a><br>Email: <a href="mailto:pisina.gr@gmail.com">pisina.gr@gmail.com</a></p>
+ <p>Phone: <a href="tel:+302121048320">+30 212 104 8320</a><br>Mobile, WhatsApp, Viber: <a href="https://wa.me/306936505824">+30 693 650 5824</a><br>Email: <a href="mailto:pisinagr@gmail.com">pisinagr@gmail.com</a></p>
  <p>Monday–Saturday. Site visits by appointment.</p><p><a class="btn btn-o" href="https://maps.google.com/?cid=370785818317058797" rel="noopener">Open in Google Maps</a></p></div>
  <div class="cbox"><h2>What to send us</h2><ul class="ticks"><li>Area or island.</li><li>The rough size you have in mind.</li><li>Photos of the spot from two or three angles.</li><li>Whether a lorry and digger can get in.</li><li>When you would like to swim.</li></ul>
  <p>The price is given on request, in writing, for your specific pool.</p></div>
@@ -47,10 +47,10 @@ def _contact(p, B):
 def _privacy(p, B):
     return """<div class="phead phead-s"><div class="w">%s<h1>Privacy and use of photos</h1></div></div>
 <section class="band"><div class="w w-n prose">
-<h2>Who is responsible</h2><p>This website belongs to Spartakos Pools (Πισίνες Σπάρτακος), Xenofontos 112, 176 74 Kallithea, Greece. For anything about your data, write to pisina.gr@gmail.com.</p>
+<h2>Who is responsible</h2><p>This website belongs to Spartakos Pools (Πισίνες Σπάρτακος), Xenofontos 112, 176 74 Kallithea, Greece. For anything about your data, write to pisinagr@gmail.com.</p>
 <h2>What we collect</h2><p>Only what you send with the form: name, phone and whatever else you write, plus the page it was sent from. The message reaches our inbox as an email via Cloudflare. We use no advertising cookies or tracking tools.</p>
 <h2>How long we keep it</h2><p>As long as needed to reply and, if we work together, as long as the law requires for job records. You can ask us to delete it at any time.</p>
-<h2 id="photos">Photos</h2><p>Project photos on this site are our own and protected by copyright (© Spartakos Pools). You may share them with a link to the page. For any other use, such as an article or an advert, ask for permission at pisina.gr@gmail.com. Liner samples are photos from the manufacturer, Haogenplast.</p>
+<h2 id="photos">Photos</h2><p>Project photos on this site are our own and protected by copyright (© Spartakos Pools). You may share them with a link to the page. For any other use, such as an article or an advert, ask for permission at pisinagr@gmail.com. Liner samples are photos from the manufacturer, Haogenplast.</p>
 </div></section>""" % B.crumbs(p)
 
 
@@ -214,7 +214,7 @@ def more3():
                     rel=["prokat", "permit", "cost", "maint"])
     P["contact"] = dict(slug="contact", short="Contact", hero="pisina-prokat-deck-xaplostres-thea", body=_contact,
                         title="Contact | Pisina Prokat - Spartakos prefab pools, Kallithea, Athens",
-                        desc="Contact us about a prefab pool: +30 212 104 8320, WhatsApp and Viber +30 693 650 5824, pisina.gr@gmail.com. Xenofontos 112, Kallithea, Athens.",
+                        desc="Contact us about a prefab pool: +30 212 104 8320, WhatsApp and Viber +30 693 650 5824, pisinagr@gmail.com. Xenofontos 112, Kallithea, Athens.",
                         h1="Contact")
     P["privacy"] = dict(slug="privacy", short="Privacy", hero="tirkouaz-nero-leuko-liner", body=_privacy, noindex=True, no_form=True,
                         title="Privacy and use of photos | Pisina Prokat - Spartakos",
