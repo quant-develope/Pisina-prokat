@@ -10,3 +10,5 @@ Static site, Greek + English (38 + 38 pages), served by the Cloudflare worker `p
 - Lead form: `worker.js` handles `POST /api/lead` and emails pisina.gr@gmail.com via Email Routing (binding LEAD), same as the other two sites.
 - Specialisation (owner decision 2026-11-03): this site owns **pool liners, liner replacement, leaks and renovation of existing pools**. Do not add small/mini pool, holiday-rental, villa or area/region pages: other Spartakos sites own those. Removed pages 301 in `worker.js` (MOVED).
 - Owner rules: prefab (prokat) pools only, no prices (price "on request"), light theme.
+
+Builds: push to `main` starts Cloudflare Workers Builds through the Cloudflare GitHub app. If a push gets no "Workers Builds" check on GitHub, the app link is broken (happened 2026-12-04, reconnected 2026-12-06): GitHub → Settings → Applications → Cloudflare Workers and Pages.
